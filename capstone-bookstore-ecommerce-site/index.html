@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>📚 Online Book Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header role="banner">
+    <h1>📚 My Book Store</h1>
+    <nav role="navigation" aria-label="Main Navigation">
+      <a href="#">Home</a>
+      <a href="#books">Books</a>
+      <a href="#cart" onclick="showCart()">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" role="region" aria-label="Introductory Section">
+      <h2>Discover Your Next Adventure</h2>
+      <p>Explore a world of books from bestsellers to classics</p>
+      <a href="#books" class="btn" role="button">Browse Books</a>
+    </section>
+
+    <section id="books" class="features" role="region" aria-label="Book Collection">
+      <article class="card" aria-labelledby="book1-title">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/81eB+7+CkUL.jpg" alt="Cover of Atomic Habits by James Clear" />
+        <h3 id="book1-title">Atomic Habits</h3>
+        <p>By James Clear<br>Price: ₹350</p>
+        <button class="btn" onclick="addToCart('Atomic Habits', 350)">Add to Cart</button>
+      </article>
+
+      <article class="card" aria-labelledby="book2-title">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/91bYsX41DVL.jpg" alt="Cover of Rich Dad Poor Dad by Robert Kiyosaki" />
+        <h3 id="book2-title">Rich Dad Poor Dad</h3>
+        <p>By Robert Kiyosaki<br>Price: ₹299</p>
+        <button class="btn" onclick="addToCart('Rich Dad Poor Dad', 299)">Add to Cart</button>
+      </article>
+
+      <article class="card" aria-labelledby="book3-title">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/81-QB7nDh4L.jpg" alt="Cover of The Alchemist by Paulo Coelho" />
+        <h3 id="book3-title">The Alchemist</h3>
+        <p>By Paulo Coelho<br>Price: ₹280</p>
+        <button class="btn" onclick="addToCart('The Alchemist', 280)">Add to Cart</button>
+      </article>
+    </section>
+
+    <section id="cart-items" role="region" aria-label="Shopping Cart">
+      <!-- Dynamic cart content will be inserted here -->
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 My Book Store. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
